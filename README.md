@@ -1,4 +1,4 @@
-# 📒 CashBook
+# 📒 CashBook : https://cashbookhp.netlify.app/
 
 **A private, offline-first cash ledger that lives in a single HTML file.**
 
